@@ -1,0 +1,41 @@
+/* Shared interaction fixes; existing portal colors and spacing remain authoritative. */
+.academic-skip { position: fixed; top: -100px; left: 12px; z-index: 2000; padding: 12px; background: var(--bg-card, #fff); color: var(--text-primary, #1f2937); }
+.academic-skip:focus { top: 12px; }
+.mobile-navigation-close { display: none; }
+.mobile-navigation .mobile-navigation-close { display: block; margin: 12px; padding: 12px; border: 1px solid var(--border); border-radius: 8px; background: var(--bg-card); color: var(--text-primary); }
+.mobile-navigation { background: var(--sidebar-bg); color: var(--text-primary); }
+.platform-sidebar.mobile-navigation { width: 100% !important; min-width: 0 !important; }
+.platform-sidebar.mobile-navigation > div:first-child > div,
+.platform-sidebar.mobile-navigation > div:nth-child(2),
+.platform-sidebar.mobile-navigation .platform-nav-label { display: block !important; }
+.platform-sidebar.mobile-navigation nav a { justify-content: flex-start !important; padding: 12px 14px !important; }
+.platform-mobile-menu { min-width: 44px; min-height: 44px; padding: 8px; border: 1px solid var(--border); border-radius: 8px; background: var(--bg-card); color: var(--text-primary); }
+.academic-header-title { min-width: 0; }
+.academic-header-title > span { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.academic-menu { min-width: 44px; min-height: 44px; flex-shrink: 0; }
+.academic-search:focus-within, .platform-global-search:focus-within { outline: 3px solid #1e3a5f; outline-offset: 2px; }
+:is(.sa-portal, .mobile-navigation, .landing-page) :is(a, button, input, summary):focus-visible { outline: 3px solid #5586c4; outline-offset: 3px; }
+.mobile-navigation :is(a, button) { min-height: 44px; }
+.landing-page .solution-tabs { display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; }
+.landing-page .solution-tab { padding: 12px 18px; min-height: 44px; border: 1px solid #475569; border-radius: 10px; color: #e2e8f0; background: #1e293b; cursor: pointer; }
+.landing-page .solution-tab.active { background: #1e3a5f; border-color: #93c5fd; color: #fff; }
+.landing-page .solution-card-body { display: block; }
+.release-faq { max-width: 800px; margin: 0 auto; }
+.release-faq details { padding: 16px; border-bottom: 1px solid #475569; }
+.release-faq summary { cursor: pointer; min-height: 44px; padding: 8px 0; font-weight: 600; color: #f8fafc; }
+.release-faq p { padding-top: 12px; color: #cbd5e1; line-height: 1.7; }
+@media (max-width: 600px) {
+  .landing-page .landing-nav-inner { padding: 12px; flex-wrap: wrap; gap: 12px; }
+  .landing-page .brand-text { font-size: 16px; }
+  .landing-page .btn-nav-primary { padding: 12px; }
+  .landing-page .footer-bottom { flex-wrap: wrap; gap: 16px; }
+}
+@media (max-width: 800px) {
+  .platform-topbar { gap: 8px; }
+  .platform-topbar > div { min-width: 0; }
+  .platform-topbar > div:first-of-type { overflow: hidden; }
+  .platform-topbar > div:first-of-type > div { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; scroll-behavior: auto !important; }
+}

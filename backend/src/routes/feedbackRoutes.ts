@@ -1,0 +1,14 @@
+import { Router } from 'express';
+import { protect, authorizeRoles } from '../middleware/authMiddleware.js';
+import { maintenanceGuard } from '../middleware/maintenanceMiddleware.js';
+import { createFeedbackPeriod, listFeedbackPeriods, submitAnonymousFeedback, feedbackModeration, moderateFeedback, finalizeFeedback, feedbackAggregate } from '../services/anonymousFeedback.js';
+const router = Router();
+router.use(protect, maintenanceGuard, authorizeRoles('university_admin', 'lecturer', 'student'), (_req, res, next) => { res.set('Cache-Control', 'no-store'); next(); });
+router.get('/periods', async (req, res) => { res.json({ success: true, ...await listFeedbackPeriods(req) }); });
+router.post('/periods', authorizeRoles('university_admin'), async (req, res) => { res.status(201).json({ success: true, data: await createFeedbackPeriod(req) }); });
+router.post('/periods/:id/responses', authorizeRoles('student'), async (req, res) => { res.status(201).json({ success: true, data: await submitAnonymousFeedback(req) }); });
+router.get('/periods/:id/moderation', authorizeRoles('university_admin'), async (req, res) => { res.json({ success: true, ...await feedbackModeration(req) }); });
+router.patch('/periods/:id/moderation/:responseId', authorizeRoles('university_admin'), async (req, res) => { res.json({ success: true, data: await moderateFeedback(req) }); });
+router.post('/periods/:id/finalize', authorizeRoles('university_admin'), async (req, res) => { res.json({ success: true, data: await finalizeFeedback(req) }); });
+router.get('/periods/:id/aggregate', authorizeRoles('university_admin', 'lecturer'), async (req, res) => { res.json({ success: true, data: await feedbackAggregate(req) }); });
+export default router;

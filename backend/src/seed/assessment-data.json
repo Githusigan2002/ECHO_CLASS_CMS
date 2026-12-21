@@ -1,0 +1,757 @@
+{
+    "superAdmin":  {
+                       "firstName":  "System",
+                       "lastName":  "Administrator",
+                       "email":  "superadmin@echoclass.com"
+                   },
+    "universities":  [
+                         {
+                             "code":  "ESU",
+                             "name":  "ESU Demo University",
+                             "email":  "contact@esu.lk"
+                         },
+                         {
+                             "code":  "abc",
+                             "name":  "abc Demo Campus",
+                             "email":  "contact@abc.lk"
+                         }
+                     ],
+    "faculties":  [
+                      {
+                          "universityCode":  "ESU",
+                          "code":  "FCT",
+                          "name":  "Faculty of Computing and Technology"
+                      },
+                      {
+                          "universityCode":  "ESU",
+                          "code":  "FBM",
+                          "name":  "Faculty of Business and Management"
+                      },
+                      {
+                          "universityCode":  "ABC",
+                          "code":  "FCT",
+                          "name":  "Faculty of Computing and Technology"
+                      },
+                      {
+                          "universityCode":  "ABC",
+                          "code":  "FBM",
+                          "name":  "Faculty of Business and Management"
+                      }
+                  ],
+    "departments":  [
+                        {
+                            "universityCode":  "ESU",
+                            "facultyCode":  "FCT",
+                            "code":  "DCS",
+                            "name":  "Department of Computing"
+                        },
+                        {
+                            "universityCode":  "ESU",
+                            "facultyCode":  "FBM",
+                            "code":  "DBM",
+                            "name":  "Department of Business Management"
+                        },
+                        {
+                            "universityCode":  "ABC",
+                            "facultyCode":  "FCT",
+                            "code":  "DCS",
+                            "name":  "Department of Computing"
+                        },
+                        {
+                            "universityCode":  "ABC",
+                            "facultyCode":  "FBM",
+                            "code":  "DBM",
+                            "name":  "Department of Business Management"
+                        }
+                    ],
+    "courses":  [
+                    {
+                        "universityCode":  "ESU",
+                        "departmentCode":  "DCS",
+                        "code":  "BSCSE",
+                        "name":  "BSc Software Engineering",
+                        "durationYears":  3
+                    },
+                    {
+                        "universityCode":  "ESU",
+                        "departmentCode":  "DBM",
+                        "code":  "BBA",
+                        "name":  "Bachelor of Business Administration",
+                        "durationYears":  3
+                    },
+                    {
+                        "universityCode":  "ABC",
+                        "departmentCode":  "DCS",
+                        "code":  "BSCSE",
+                        "name":  "BSc Software Engineering",
+                        "durationYears":  3
+                    },
+                    {
+                        "universityCode":  "ABC",
+                        "departmentCode":  "DBM",
+                        "code":  "BBA",
+                        "name":  "Bachelor of Business Administration",
+                        "durationYears":  3
+                    }
+                ],
+    "batches":  [
+                    {
+                        "universityCode":  "ESU",
+                        "courseCode":  "BSCSE",
+                        "key":  "ESU-SE-2026",
+                        "name":  "Software Engineering Intake 2026",
+                        "academicYear":  "2026"
+                    },
+                    {
+                        "universityCode":  "ESU",
+                        "courseCode":  "BBA",
+                        "key":  "ESU-BA-2026",
+                        "name":  "Business Administration Intake 2026",
+                        "academicYear":  "2026"
+                    },
+                    {
+                        "universityCode":  "ABC",
+                        "courseCode":  "BSCSE",
+                        "key":  "abc-SE-2026",
+                        "name":  "Software Engineering Intake 2026",
+                        "academicYear":  "2026"
+                    },
+                    {
+                        "universityCode":  "ABC",
+                        "courseCode":  "BBA",
+                        "key":  "abc-BA-2026",
+                        "name":  "Business Administration Intake 2026",
+                        "academicYear":  "2026"
+                    }
+                ],
+    "classes":  [
+                    {
+                        "universityCode":  "ESU",
+                        "batchKey":  "ESU-SE-2026",
+                        "key":  "ESU-SE-26-A",
+                        "name":  "SE 2026 - Group A",
+                        "semester":  1
+                    },
+                    {
+                        "universityCode":  "ESU",
+                        "batchKey":  "ESU-BA-2026",
+                        "key":  "ESU-BA-26-A",
+                        "name":  "BA 2026 - Group A",
+                        "semester":  1
+                    },
+                    {
+                        "universityCode":  "ABC",
+                        "batchKey":  "abc-SE-2026",
+                        "key":  "abc-SE-26-A",
+                        "name":  "SE 2026 - Group A",
+                        "semester":  1
+                    },
+                    {
+                        "universityCode":  "ABC",
+                        "batchKey":  "abc-BA-2026",
+                        "key":  "abc-BA-26-A",
+                        "name":  "BA 2026 - Group A",
+                        "semester":  1
+                    }
+                ],
+    "subjects":  [
+                     {
+                         "universityCode":  "ESU",
+                         "courseCode":  "BSCSE",
+                         "code":  "SE101",
+                         "name":  "Programming Fundamentals",
+                         "semester":  1,
+                         "credits":  4
+                     },
+                     {
+                         "universityCode":  "ESU",
+                         "courseCode":  "BSCSE",
+                         "code":  "SE102",
+                         "name":  "Database Systems",
+                         "semester":  1,
+                         "credits":  3
+                     },
+                     {
+                         "universityCode":  "ESU",
+                         "courseCode":  "BSCSE",
+                         "code":  "SE103",
+                         "name":  "Web Development",
+                         "semester":  1,
+                         "credits":  4
+                     },
+                     {
+                         "universityCode":  "ESU",
+                         "courseCode":  "BBA",
+                         "code":  "BA101",
+                         "name":  "Principles of Management",
+                         "semester":  1,
+                         "credits":  3
+                     },
+                     {
+                         "universityCode":  "ESU",
+                         "courseCode":  "BBA",
+                         "code":  "BA102",
+                         "name":  "Business Communication",
+                         "semester":  1,
+                         "credits":  3
+                     },
+                     {
+                         "universityCode":  "ESU",
+                         "courseCode":  "BBA",
+                         "code":  "BA103",
+                         "name":  "Business Mathematics",
+                         "semester":  1,
+                         "credits":  4
+                     },
+                     {
+                         "universityCode":  "ABC",
+                         "courseCode":  "BSCSE",
+                         "code":  "SE101",
+                         "name":  "Programming Fundamentals",
+                         "semester":  1,
+                         "credits":  4
+                     },
+                     {
+                         "universityCode":  "ABC",
+                         "courseCode":  "BSCSE",
+                         "code":  "SE102",
+                         "name":  "Database Systems",
+                         "semester":  1,
+                         "credits":  3
+                     },
+                     {
+                         "universityCode":  "ABC",
+                         "courseCode":  "BSCSE",
+                         "code":  "SE103",
+                         "name":  "Web Development",
+                         "semester":  1,
+                         "credits":  4
+                     },
+                     {
+                         "universityCode":  "ABC",
+                         "courseCode":  "BBA",
+                         "code":  "BA101",
+                         "name":  "Principles of Management",
+                         "semester":  1,
+                         "credits":  3
+                     },
+                     {
+                         "universityCode":  "ABC",
+                         "courseCode":  "BBA",
+                         "code":  "BA102",
+                         "name":  "Business Communication",
+                         "semester":  1,
+                         "credits":  3
+                     },
+                     {
+                         "universityCode":  "ABC",
+                         "courseCode":  "BBA",
+                         "code":  "BA103",
+                         "name":  "Business Mathematics",
+                         "semester":  1,
+                         "credits":  4
+                     }
+                 ],
+    "admins":  [
+                   {
+                       "firstName":  "University",
+                       "lastName":  "Administrator",
+                       "email":  "admin@esu.lk",
+                       "role":  "university_admin",
+                       "universityCode":  "ESU"
+                   },
+                   {
+                       "firstName":  "University",
+                       "lastName":  "Administrator",
+                       "email":  "admin@abc.lk",
+                       "role":  "university_admin",
+                       "universityCode":  "abc"
+                   }
+               ],
+    "lecturers":  [
+                      {
+                          "universityCode":  "ESU",
+                          "departmentCode":  "DCS",
+                          "lecturerId":  "ESU-LEC-001",
+                          "firstName":  "Aravinthan",
+                          "lastName":  "Suthakaran",
+                          "email":  "lecturer001@esu.lk",
+                          "designation":  "Lecturer"
+                      },
+                      {
+                          "universityCode":  "ESU",
+                          "departmentCode":  "DBM",
+                          "lecturerId":  "ESU-LEC-002",
+                          "firstName":  "Nitharsana",
+                          "lastName":  "Sivakumar",
+                          "email":  "lecturer002@esu.lk",
+                          "designation":  "Lecturer"
+                      },
+                      {
+                          "universityCode":  "ABC",
+                          "departmentCode":  "DCS",
+                          "lecturerId":  "abc-LEC-001",
+                          "firstName":  "Dilakshan",
+                          "lastName":  "Tharmalingam",
+                          "email":  "lecturer001@abc.lk",
+                          "designation":  "Lecturer"
+                      },
+                      {
+                          "universityCode":  "ABC",
+                          "departmentCode":  "DBM",
+                          "lecturerId":  "abc-LEC-002",
+                          "firstName":  "Saranya",
+                          "lastName":  "Rajendran",
+                          "email":  "lecturer002@abc.lk",
+                          "designation":  "Lecturer"
+                      }
+                  ],
+    "students":  [
+                     {
+                         "universityCode":  "ESU",
+                         "classKey":  "ESU-SE-26-A",
+                         "studentId":  "ESU-STU-001",
+                         "registrationNo":  "ESU/2026/SE/001",
+                         "firstName":  "Aravinth",
+                         "lastName":  "Sivarajah",
+                         "email":  "student001@esu.lk"
+                     },
+                     {
+                         "universityCode":  "ESU",
+                         "classKey":  "ESU-SE-26-A",
+                         "studentId":  "ESU-STU-002",
+                         "registrationNo":  "ESU/2026/SE/002",
+                         "firstName":  "Kavin",
+                         "lastName":  "Tharmalingam",
+                         "email":  "student002@esu.lk"
+                     },
+                     {
+                         "universityCode":  "ESU",
+                         "classKey":  "ESU-SE-26-A",
+                         "studentId":  "ESU-STU-003",
+                         "registrationNo":  "ESU/2026/SE/003",
+                         "firstName":  "Nitharsana",
+                         "lastName":  "Rajendran",
+                         "email":  "student003@esu.lk"
+                     },
+                     {
+                         "universityCode":  "ESU",
+                         "classKey":  "ESU-SE-26-A",
+                         "studentId":  "ESU-STU-004",
+                         "registrationNo":  "ESU/2026/SE/004",
+                         "firstName":  "Tharshan",
+                         "lastName":  "Sivakumar",
+                         "email":  "student004@esu.lk"
+                     },
+                     {
+                         "universityCode":  "ESU",
+                         "classKey":  "ESU-SE-26-A",
+                         "studentId":  "ESU-STU-005",
+                         "registrationNo":  "ESU/2026/SE/005",
+                         "firstName":  "Abinaya",
+                         "lastName":  "Kanagarajah",
+                         "email":  "student005@esu.lk"
+                     },
+                     {
+                         "universityCode":  "ESU",
+                         "classKey":  "ESU-SE-26-A",
+                         "studentId":  "ESU-STU-006",
+                         "registrationNo":  "ESU/2026/SE/006",
+                         "firstName":  "Mathushan",
+                         "lastName":  "Balendran",
+                         "email":  "student006@esu.lk"
+                     },
+                     {
+                         "universityCode":  "ESU",
+                         "classKey":  "ESU-SE-26-A",
+                         "studentId":  "ESU-STU-007",
+                         "registrationNo":  "ESU/2026/SE/007",
+                         "firstName":  "Keerthana",
+                         "lastName":  "Nadarajah",
+                         "email":  "student007@esu.lk"
+                     },
+                     {
+                         "universityCode":  "ESU",
+                         "classKey":  "ESU-SE-26-A",
+                         "studentId":  "ESU-STU-008",
+                         "registrationNo":  "ESU/2026/SE/008",
+                         "firstName":  "Piratheep",
+                         "lastName":  "Selvarajah",
+                         "email":  "student008@esu.lk"
+                     },
+                     {
+                         "universityCode":  "ESU",
+                         "classKey":  "ESU-SE-26-A",
+                         "studentId":  "ESU-STU-009",
+                         "registrationNo":  "ESU/2026/SE/009",
+                         "firstName":  "Janani",
+                         "lastName":  "Suthakaran",
+                         "email":  "student009@esu.lk"
+                     },
+                     {
+                         "universityCode":  "ESU",
+                         "classKey":  "ESU-SE-26-A",
+                         "studentId":  "ESU-STU-010",
+                         "registrationNo":  "ESU/2026/SE/010",
+                         "firstName":  "Vithushan",
+                         "lastName":  "Mahendran",
+                         "email":  "student010@esu.lk"
+                     },
+                     {
+                         "universityCode":  "ESU",
+                         "classKey":  "ESU-BA-26-A",
+                         "studentId":  "ESU-STU-011",
+                         "registrationNo":  "ESU/2026/BA/001",
+                         "firstName":  "Thivya",
+                         "lastName":  "Yogarajah",
+                         "email":  "student011@esu.lk"
+                     },
+                     {
+                         "universityCode":  "ESU",
+                         "classKey":  "ESU-BA-26-A",
+                         "studentId":  "ESU-STU-012",
+                         "registrationNo":  "ESU/2026/BA/002",
+                         "firstName":  "Kirushan",
+                         "lastName":  "Chandrakumar",
+                         "email":  "student012@esu.lk"
+                     },
+                     {
+                         "universityCode":  "ESU",
+                         "classKey":  "ESU-BA-26-A",
+                         "studentId":  "ESU-STU-013",
+                         "registrationNo":  "ESU/2026/BA/003",
+                         "firstName":  "Harini",
+                         "lastName":  "Jeyakumar",
+                         "email":  "student013@esu.lk"
+                     },
+                     {
+                         "universityCode":  "ESU",
+                         "classKey":  "ESU-BA-26-A",
+                         "studentId":  "ESU-STU-014",
+                         "registrationNo":  "ESU/2026/BA/004",
+                         "firstName":  "Sutharsan",
+                         "lastName":  "Ganesan",
+                         "email":  "student014@esu.lk"
+                     },
+                     {
+                         "universityCode":  "ESU",
+                         "classKey":  "ESU-BA-26-A",
+                         "studentId":  "ESU-STU-015",
+                         "registrationNo":  "ESU/2026/BA/005",
+                         "firstName":  "Anushiya",
+                         "lastName":  "Sivanesan",
+                         "email":  "student015@esu.lk"
+                     },
+                     {
+                         "universityCode":  "ESU",
+                         "classKey":  "ESU-BA-26-A",
+                         "studentId":  "ESU-STU-016",
+                         "registrationNo":  "ESU/2026/BA/006",
+                         "firstName":  "Kabilan",
+                         "lastName":  "Rasalingam",
+                         "email":  "student016@esu.lk"
+                     },
+                     {
+                         "universityCode":  "ESU",
+                         "classKey":  "ESU-BA-26-A",
+                         "studentId":  "ESU-STU-017",
+                         "registrationNo":  "ESU/2026/BA/007",
+                         "firstName":  "Tharshini",
+                         "lastName":  "Pathmanathan",
+                         "email":  "student017@esu.lk"
+                     },
+                     {
+                         "universityCode":  "ESU",
+                         "classKey":  "ESU-BA-26-A",
+                         "studentId":  "ESU-STU-018",
+                         "registrationNo":  "ESU/2026/BA/008",
+                         "firstName":  "Akilan",
+                         "lastName":  "Ravindran",
+                         "email":  "student018@esu.lk"
+                     },
+                     {
+                         "universityCode":  "ESU",
+                         "classKey":  "ESU-BA-26-A",
+                         "studentId":  "ESU-STU-019",
+                         "registrationNo":  "ESU/2026/BA/009",
+                         "firstName":  "Pavithra",
+                         "lastName":  "Kuganesan",
+                         "email":  "student019@esu.lk"
+                     },
+                     {
+                         "universityCode":  "ESU",
+                         "classKey":  "ESU-BA-26-A",
+                         "studentId":  "ESU-STU-020",
+                         "registrationNo":  "ESU/2026/BA/010",
+                         "firstName":  "Niranjan",
+                         "lastName":  "Satkunarajah",
+                         "email":  "student020@esu.lk"
+                     },
+                     {
+                         "universityCode":  "ABC",
+                         "classKey":  "abc-SE-26-A",
+                         "studentId":  "abc-STU-001",
+                         "registrationNo":  "abc/2026/SE/001",
+                         "firstName":  "Gajendran",
+                         "lastName":  "Sivalingam",
+                         "email":  "student001@abc.lk"
+                     },
+                     {
+                         "universityCode":  "ABC",
+                         "classKey":  "abc-SE-26-A",
+                         "studentId":  "abc-STU-002",
+                         "registrationNo":  "abc/2026/SE/002",
+                         "firstName":  "Dharani",
+                         "lastName":  "Balasubramaniam",
+                         "email":  "student002@abc.lk"
+                     },
+                     {
+                         "universityCode":  "ABC",
+                         "classKey":  "abc-SE-26-A",
+                         "studentId":  "abc-STU-003",
+                         "registrationNo":  "abc/2026/SE/003",
+                         "firstName":  "Praveen",
+                         "lastName":  "Thiruchelvam",
+                         "email":  "student003@abc.lk"
+                     },
+                     {
+                         "universityCode":  "ABC",
+                         "classKey":  "abc-SE-26-A",
+                         "studentId":  "abc-STU-004",
+                         "registrationNo":  "abc/2026/SE/004",
+                         "firstName":  "Sharmila",
+                         "lastName":  "Arulanantham",
+                         "email":  "student004@abc.lk"
+                     },
+                     {
+                         "universityCode":  "ABC",
+                         "classKey":  "abc-SE-26-A",
+                         "studentId":  "abc-STU-005",
+                         "registrationNo":  "abc/2026/SE/005",
+                         "firstName":  "Vignesh",
+                         "lastName":  "Rajaratnam",
+                         "email":  "student005@abc.lk"
+                     },
+                     {
+                         "universityCode":  "ABC",
+                         "classKey":  "abc-SE-26-A",
+                         "studentId":  "abc-STU-006",
+                         "registrationNo":  "abc/2026/SE/006",
+                         "firstName":  "Kavitha",
+                         "lastName":  "Selvakumar",
+                         "email":  "student006@abc.lk"
+                     },
+                     {
+                         "universityCode":  "ABC",
+                         "classKey":  "abc-SE-26-A",
+                         "studentId":  "abc-STU-007",
+                         "registrationNo":  "abc/2026/SE/007",
+                         "firstName":  "Thinesh",
+                         "lastName":  "Jegatheesan",
+                         "email":  "student007@abc.lk"
+                     },
+                     {
+                         "universityCode":  "ABC",
+                         "classKey":  "abc-SE-26-A",
+                         "studentId":  "abc-STU-008",
+                         "registrationNo":  "abc/2026/SE/008",
+                         "firstName":  "Aarthi",
+                         "lastName":  "Saravanakumar",
+                         "email":  "student008@abc.lk"
+                     },
+                     {
+                         "universityCode":  "ABC",
+                         "classKey":  "abc-SE-26-A",
+                         "studentId":  "abc-STU-009",
+                         "registrationNo":  "abc/2026/SE/009",
+                         "firstName":  "Sasikumar",
+                         "lastName":  "Nithiyanandan",
+                         "email":  "student009@abc.lk"
+                     },
+                     {
+                         "universityCode":  "ABC",
+                         "classKey":  "abc-SE-26-A",
+                         "studentId":  "abc-STU-010",
+                         "registrationNo":  "abc/2026/SE/010",
+                         "firstName":  "Anushka",
+                         "lastName":  "Sivaruban",
+                         "email":  "student010@abc.lk"
+                     },
+                     {
+                         "universityCode":  "ABC",
+                         "classKey":  "abc-BA-26-A",
+                         "studentId":  "abc-STU-011",
+                         "registrationNo":  "abc/2026/BA/001",
+                         "firstName":  "Ramesh",
+                         "lastName":  "Navaratnam",
+                         "email":  "student011@abc.lk"
+                     },
+                     {
+                         "universityCode":  "ABC",
+                         "classKey":  "abc-BA-26-A",
+                         "studentId":  "abc-STU-012",
+                         "registrationNo":  "abc/2026/BA/002",
+                         "firstName":  "Vaishnavi",
+                         "lastName":  "Thayaparan",
+                         "email":  "student012@abc.lk"
+                     },
+                     {
+                         "universityCode":  "ABC",
+                         "classKey":  "abc-BA-26-A",
+                         "studentId":  "abc-STU-013",
+                         "registrationNo":  "abc/2026/BA/003",
+                         "firstName":  "Ruban",
+                         "lastName":  "Gunasekaram",
+                         "email":  "student013@abc.lk"
+                     },
+                     {
+                         "universityCode":  "ABC",
+                         "classKey":  "abc-BA-26-A",
+                         "studentId":  "abc-STU-014",
+                         "registrationNo":  "abc/2026/BA/004",
+                         "firstName":  "Priyanka",
+                         "lastName":  "Sivapalan",
+                         "email":  "student014@abc.lk"
+                     },
+                     {
+                         "universityCode":  "ABC",
+                         "classKey":  "abc-BA-26-A",
+                         "studentId":  "abc-STU-015",
+                         "registrationNo":  "abc/2026/BA/005",
+                         "firstName":  "Sanjeev",
+                         "lastName":  "Thirunavukkarasu",
+                         "email":  "student015@abc.lk"
+                     },
+                     {
+                         "universityCode":  "ABC",
+                         "classKey":  "abc-BA-26-A",
+                         "studentId":  "abc-STU-016",
+                         "registrationNo":  "abc/2026/BA/006",
+                         "firstName":  "Dharshika",
+                         "lastName":  "Arumugam",
+                         "email":  "student016@abc.lk"
+                     },
+                     {
+                         "universityCode":  "ABC",
+                         "classKey":  "abc-BA-26-A",
+                         "studentId":  "abc-STU-017",
+                         "registrationNo":  "abc/2026/BA/007",
+                         "firstName":  "Kishore",
+                         "lastName":  "Jeyaseelan",
+                         "email":  "student017@abc.lk"
+                     },
+                     {
+                         "universityCode":  "ABC",
+                         "classKey":  "abc-BA-26-A",
+                         "studentId":  "abc-STU-018",
+                         "registrationNo":  "abc/2026/BA/008",
+                         "firstName":  "Madhumitha",
+                         "lastName":  "Kanthasamy",
+                         "email":  "student018@abc.lk"
+                     },
+                     {
+                         "universityCode":  "ABC",
+                         "classKey":  "abc-BA-26-A",
+                         "studentId":  "abc-STU-019",
+                         "registrationNo":  "abc/2026/BA/009",
+                         "firstName":  "Tharun",
+                         "lastName":  "Sivasubramaniam",
+                         "email":  "student019@abc.lk"
+                     },
+                     {
+                         "universityCode":  "ABC",
+                         "classKey":  "abc-BA-26-A",
+                         "studentId":  "abc-STU-020",
+                         "registrationNo":  "abc/2026/BA/010",
+                         "firstName":  "Shalini",
+                         "lastName":  "Kandasamy",
+                         "email":  "student020@abc.lk"
+                     }
+                 ],
+    "teachingAllocations":  [
+                                {
+                                    "universityCode":  "ESU",
+                                    "classKey":  "ESU-SE-26-A",
+                                    "subjectCode":  "SE101",
+                                    "lecturerId":  "ESU-LEC-001",
+                                    "validFrom":  "2026-09-01"
+                                },
+                                {
+                                    "universityCode":  "ESU",
+                                    "classKey":  "ESU-SE-26-A",
+                                    "subjectCode":  "SE102",
+                                    "lecturerId":  "ESU-LEC-001",
+                                    "validFrom":  "2026-09-01"
+                                },
+                                {
+                                    "universityCode":  "ESU",
+                                    "classKey":  "ESU-SE-26-A",
+                                    "subjectCode":  "SE103",
+                                    "lecturerId":  "ESU-LEC-001",
+                                    "validFrom":  "2026-09-01"
+                                },
+                                {
+                                    "universityCode":  "ESU",
+                                    "classKey":  "ESU-BA-26-A",
+                                    "subjectCode":  "BA101",
+                                    "lecturerId":  "ESU-LEC-002",
+                                    "validFrom":  "2026-09-01"
+                                },
+                                {
+                                    "universityCode":  "ESU",
+                                    "classKey":  "ESU-BA-26-A",
+                                    "subjectCode":  "BA102",
+                                    "lecturerId":  "ESU-LEC-002",
+                                    "validFrom":  "2026-09-01"
+                                },
+                                {
+                                    "universityCode":  "ESU",
+                                    "classKey":  "ESU-BA-26-A",
+                                    "subjectCode":  "BA103",
+                                    "lecturerId":  "ESU-LEC-002",
+                                    "validFrom":  "2026-09-01"
+                                },
+                                {
+                                    "universityCode":  "ABC",
+                                    "classKey":  "abc-SE-26-A",
+                                    "subjectCode":  "SE101",
+                                    "lecturerId":  "abc-LEC-001",
+                                    "validFrom":  "2026-09-01"
+                                },
+                                {
+                                    "universityCode":  "ABC",
+                                    "classKey":  "abc-SE-26-A",
+                                    "subjectCode":  "SE102",
+                                    "lecturerId":  "abc-LEC-001",
+                                    "validFrom":  "2026-09-01"
+                                },
+                                {
+                                    "universityCode":  "ABC",
+                                    "classKey":  "abc-SE-26-A",
+                                    "subjectCode":  "SE103",
+                                    "lecturerId":  "abc-LEC-001",
+                                    "validFrom":  "2026-09-01"
+                                },
+                                {
+                                    "universityCode":  "ABC",
+                                    "classKey":  "abc-BA-26-A",
+                                    "subjectCode":  "BA101",
+                                    "lecturerId":  "abc-LEC-002",
+                                    "validFrom":  "2026-09-01"
+                                },
+                                {
+                                    "universityCode":  "ABC",
+                                    "classKey":  "abc-BA-26-A",
+                                    "subjectCode":  "BA102",
+                                    "lecturerId":  "abc-LEC-002",
+                                    "validFrom":  "2026-09-01"
+                                },
+                                {
+                                    "universityCode":  "ABC",
+                                    "classKey":  "abc-BA-26-A",
+                                    "subjectCode":  "BA103",
+                                    "lecturerId":  "abc-LEC-002",
+                                    "validFrom":  "2026-09-01"
+                                }
+                            ]
+}

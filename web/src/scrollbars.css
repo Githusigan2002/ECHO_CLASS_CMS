@@ -1,0 +1,22 @@
+/* Hide vertical scrollbar chrome on these pages without disabling scrolling. */
+html:has(:is(.landing-page, .access-page, .sa-portal, .academic-layout)),
+body:has(:is(.landing-page, .access-page, .sa-portal, .academic-layout)),
+.academic-sidebar nav,
+body:has(.academic-layout) .MuiDialog-paper,
+body:has(.academic-layout) .MuiDialogContent-root,
+.sa-portal .platform-sidebar nav,
+.sa-portal .sa-modal-backdrop,
+.sa-portal .sa-dialog {
+  scrollbar-width: none;
+}
+
+html:has(:is(.landing-page, .access-page, .sa-portal, .academic-layout))::-webkit-scrollbar,
+body:has(:is(.landing-page, .access-page, .sa-portal, .academic-layout))::-webkit-scrollbar,
+.academic-sidebar nav::-webkit-scrollbar,
+body:has(.academic-layout) .MuiDialog-paper::-webkit-scrollbar,
+body:has(.academic-layout) .MuiDialogContent-root::-webkit-scrollbar,
+.sa-portal .platform-sidebar nav::-webkit-scrollbar,
+.sa-portal .sa-modal-backdrop::-webkit-scrollbar,
+.sa-portal .sa-dialog::-webkit-scrollbar {
+  width: 0;
+}

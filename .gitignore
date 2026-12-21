@@ -1,0 +1,72 @@
+# Dependencies
+node_modules/
+
+# Build output and caches
+dist/
+dist-ssr/
+build/
+coverage/
+*.tsbuildinfo
+.eslintcache
+.cache/
+
+# Environment variables and secrets
+.env
+.env.*
+*.env
+!.env.example
+!*.env.example
+*.local
+
+# Private keys, certificates, and signing credentials
+*.pem
+*.key
+*.crt
+*.cer
+*.pfx
+*.p12
+*.p8
+*.jks
+*.keystore
+*.mobileprovision
+*service-account*.json
+*credentials*.json
+google-services.json
+GoogleService-Info.plist
+
+# Local credentials, backups, and private storage
+atlas-credentials.env
+.private/
+*.sqlite
+*.sqlite3
+*.db
+*.dump
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Disposable verification copies and local test output
+.phase4-verification/
+playwright-report/
+test-results/
+blob-report/
+
+# Editor and OS files
+.vscode/*
+!.vscode/extensions.json
+.idea/
+*.iml
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+.DS_Store
+Thumbs.db
+Desktop.ini

@@ -1,0 +1,107 @@
+@import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700&display=swap');
+
+.ua-theme, .ua-dialog {
+  --bg-page: #121212; --bg-card: #1e1e1e; --bg-element: #252525; --bg-input: #181818;
+  --text-primary: #fff; --text-secondary: #98989d; --border: #2c2c2e;
+  --brand-primary: #00e5ff; --sidebar-bg: #161616; --sidebar-active-bg: #163237;
+  --font-sans: 'Inter', system-ui, sans-serif;
+  color-scheme: dark; font-size: 14px; font-family: var(--font-sans);
+}
+.ua-theme .academic-sidebar { width: 264px; flex-basis: 264px; }
+.ua-theme .academic-brand { padding: 24px 16px; gap: 8px; }
+.ua-theme .academic-account > span { background: #163237; color: #00e5ff; }
+.ua-theme .academic-brand small { font-size: 11px; }
+.ua-theme .academic-header { height: 72px; background: #161616; padding-inline: 24px; }
+.ua-theme .academic-header-title { min-width: 0; }
+.ua-theme .academic-header-title > span { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.ua-theme .academic-account > span { flex-shrink: 0; }
+.ua-theme .academic-account > div { display: block; min-width: 0; max-width: min(320px, 36vw); }
+.ua-theme .academic-account strong { display: block; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.ua-theme .academic-nav { font-size: 13px; padding: 12px; margin-bottom: 8px; }
+.ua-theme .academic-nav.active { box-shadow: inset 3px 0 #00e5ff; font-weight: 600; }
+.ua-theme .academic-search { margin-bottom: 24px; border-radius: 8px; }
+.ua-theme .academic-logout:hover { color: #ff453a; border-color: #ff453a; }
+.ua-theme :is(button, a, input, select, textarea):focus-visible { outline: 2px solid #00e5ff; outline-offset: 3px; }
+.ua-theme .platform-page { padding: 32px; }
+.ua-theme .platform-heading { margin-bottom: 24px; }
+.ua-theme .platform-page :is(h1, h2, h3) { font-family: var(--font-sans); font-weight: 600; letter-spacing: -.025em; }
+.ua-theme .platform-page h1 { font-size: 24px; }
+.ua-theme .platform-page h2 { font-size: 18px; }
+.ua-theme .platform-eyebrow { font-size: 11px; margin-bottom: 8px; }
+.ua-theme .platform-card { border-radius: 16px; padding: 20px; margin-bottom: 24px; box-shadow: none; }
+.ua-theme .platform-stats { grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 24px; }
+.ua-theme .platform-stats .platform-card { border-top: 1px solid #2c2c2e; }
+.ua-theme .platform-number { font-family: 'JetBrains Mono', monospace; font-size: 32px; font-weight: 700; color: #00e5ff; letter-spacing: -.04em; margin: 16px 0 8px; }
+.ua-theme .platform-columns { gap: 24px; }
+.ua-theme .platform-page .platform-primary { background: #00e5ff; border-color: #00e5ff; color: #121212; }
+.ua-theme .platform-page button { border-radius: 8px; }
+.ua-theme .platform-page button:hover:not(:disabled) { border-color: #00e5ff; }
+.ua-theme .platform-page .platform-primary:hover:not(:disabled) { background: #56edff; }
+.ua-theme .platform-actions { gap: 8px; }
+.ua-theme .platform-toolbar { gap: 16px; margin-bottom: 24px; }
+.ua-theme .platform-table { font-size: 14px; }
+.ua-theme .platform-table th { padding: 16px; background: #181818; font-size: 11px; }
+.ua-theme .platform-table td { padding: 16px; border-bottom-color: #2c2c2e; }
+.ua-theme .platform-table tbody tr:hover { background: #252525; }
+.ua-theme .platform-table .platform-actions button { padding: 8px 12px; font-size: 12px; }
+.ua-theme .platform-pagination { margin-top: 24px; gap: 16px; color: #98989d; }
+:is(.ua-theme, .ua-dialog) .platform-badge { background: #292929; color: #98989d; padding: 4px 8px; font-weight: 600; }
+:is(.ua-theme, .ua-dialog) :is(.platform-active, .platform-published, .platform-resolved, .platform-graded, .platform-approved) { background: #192b1d; color: #32d74b; }
+:is(.ua-theme, .ua-dialog) :is(.platform-pending, .platform-scheduled, .platform-submitted, .platform-under_review) { background: #163237; color: #00e5ff; }
+:is(.ua-theme, .ua-dialog) :is(.platform-suspended, .platform-urgent, .platform-high, .platform-rejected, .platform-inactive) { background: #3a1c1c; color: #ff453a; }
+.ua-theme .academic-details { gap: 24px; }
+.ua-theme .academic-details > div { padding-bottom: 16px; border-bottom: 1px solid #2c2c2e; }
+.ua-theme .academic-details dt { margin-bottom: 8px; }
+.ua-theme .academic-modal-form { gap: 24px; }
+.ua-dialog .academic-modal-form, .ua-dialog .academic-details { gap: 24px; }
+.ua-dialog .academic-details > div { padding-bottom: 16px; border-bottom: 1px solid #2c2c2e; }
+.ua-dialog a { color: #00e5ff; }
+.ua-dialog .platform-actions { display: flex; gap: 8px; }
+/* Let the scoped Material theme own field spacing and buttons. */
+.ua-theme .MuiInputBase-input { padding: 16.5px 14px; border: 0; border-radius: 0; background: transparent; font-size: 14px; }
+.ua-theme .MuiInputBase-inputMultiline { padding: 0; }
+.ua-theme .MuiButton-root { font-family: var(--font-sans); }
+.ua-theme .MuiButton-containedPrimary { background: #00e5ff; color: #121212; border-color: #00e5ff; }
+.ua-theme .MuiButton-text { color: #00e5ff; background: transparent; border-color: transparent; }
+.ua-dashboard-kpis { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; }
+.ua-theme .ua-kpi { text-decoration: none; color: #fff; }
+.ua-kpi > div:first-child { display: flex; justify-content: space-between; align-items: center; gap: 16px; color: #98989d; }
+.ua-kpi small { display: block; }
+.ua-dashboard-grid { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); gap: 24px; }
+.ua-dashboard-grid > .platform-card { margin-bottom: 0; }
+.ua-chart-card { grid-column: span 8; }
+.ua-alert-card { grid-column: span 4; }
+.ua-section-heading { display: flex; justify-content: space-between; align-items: start; gap: 16px; flex-wrap: wrap; }
+.ua-section-heading h2 { margin-bottom: 8px; }
+.ua-section-heading p { margin: 0; font-size: 12px; }
+.ua-enrollment-chart { width: 100%; height: auto; display: block; margin-top: 24px; overflow: visible; }
+.ua-chart-label { fill: #98989d; font: 12px 'Inter', sans-serif; }
+.ua-chart-legend { display: flex; align-items: center; gap: 8px; font-size: 12px; color: #98989d; }
+.ua-chart-legend i { width: 8px; height: 8px; border-radius: 50%; background: #00e5ff; }
+.ua-alert { display: block; padding: 16px; margin-top: 16px; border-radius: 8px; background: #3a1c1c; border-left: 4px solid #ff453a; text-decoration: none; }
+.ua-theme .ua-alert { color: #ff453a; }
+.ua-alert strong { display: block; font-size: 14px; }
+.ua-alert span { display: block; margin-top: 8px; font-size: 12px; text-transform: capitalize; }
+.ua-good-status { display: flex; align-items: center; gap: 8px; color: #32d74b; margin-top: 24px; }
+.ua-theme .ua-dashboard-lower { margin-top: 24px; grid-template-columns: 1fr 1fr; }
+.ua-theme .platform-list-row { padding-block: 16px; }
+.ua-theme .platform-list-row strong { color: #fff; font-weight: 500; }
+.ua-theme .platform-list-row:last-child { border-bottom: 0; }
+.ua-theme .platform-list-row:hover strong { color: #00e5ff; }
+@media (max-width: 1200px) { .ua-chart-card, .ua-alert-card { grid-column: span 12; } }
+@media (max-width: 800px) {
+  .ua-theme .academic-sidebar { left: -280px; }
+  .ua-theme .academic-sidebar.academic-open { left: 0; }
+  .ua-theme .academic-header { padding-inline: 16px; height: 64px; }
+  .ua-theme .platform-page { padding: 24px 16px; }
+  .ua-theme .ua-dashboard-lower { grid-template-columns: 1fr; }
+  .ua-dashboard-kpis { gap: 16px; }
+}
+@media (max-width: 600px) {
+  .ua-dashboard-kpis, .ua-theme .platform-stats { grid-template-columns: 1fr; }
+  .ua-theme .platform-card { margin-bottom: 16px; }
+  .ua-dashboard-grid { gap: 16px; }
+  .ua-theme .platform-heading { align-items: flex-start; }
+  .ua-theme .platform-toolbar > :is(input, select) { max-width: none; width: 100%; }
+  .ua-theme .platform-pagination { justify-content: center; gap: 8px; }
+}

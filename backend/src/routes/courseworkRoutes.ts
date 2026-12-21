@@ -1,0 +1,12 @@
+import { Router } from 'express';
+import { protect, authorizeRoles } from '../middleware/authMiddleware.js';
+import { maintenanceGuard } from '../middleware/maintenanceMiddleware.js';
+import { assessCoursework, assessmentQueue } from '../services/coursework.js';
+import { academicReport, exportAcademicReport } from '../services/academicReports.js';
+const router = Router();
+router.use(protect, maintenanceGuard, authorizeRoles('university_admin', 'lecturer', 'student'));
+router.get('/reports/:kind', academicReport);
+router.get('/reports/:kind/export', exportAcademicReport);
+router.get('/:resource/:id/submissions', async (req, res) => { res.set('Cache-Control', 'no-store').json({ success: true, ...await assessmentQueue(req) }); });
+router.post('/:resource/:id/assessment', authorizeRoles('university_admin', 'lecturer'), async (req, res) => { res.set('Cache-Control', 'no-store').json({ success: true, data: await assessCoursework(req) }); });
+export default router;

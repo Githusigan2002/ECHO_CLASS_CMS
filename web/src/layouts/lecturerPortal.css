@@ -1,0 +1,36 @@
+.lecturer-kpis { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; }
+.lecturer-theme .lecturer-kpi { position: relative; color: #fff; text-decoration: none; }
+.lecturer-kpi > div { display: flex; justify-content: space-between; gap: 16px; color: #98989d; }
+.lecturer-theme .lecturer-kpi:hover { border-color: #00e5ff; }
+.lecturer-kpi small { display: block; padding-right: 24px; }
+.lecturer-kpi-arrow { position: absolute; bottom: 20px; right: 20px; color: #98989d; }
+.lecturer-dashboard-grid { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); gap: 24px; }
+.lecturer-theme .lecturer-dashboard-grid > .platform-card { margin-bottom: 0; }
+.lecturer-main-panel { grid-column: span 8; }
+.lecturer-side-panel { grid-column: span 4; }
+.lecturer-section-heading { display: flex; justify-content: space-between; align-items: start; gap: 16px; flex-wrap: wrap; }
+.lecturer-section-heading h2 { margin-bottom: 8px; }
+.lecturer-section-heading p { font-size: 12px; margin: 0; }
+.lecturer-section-heading a { display: inline-flex; align-items: center; gap: 8px; font-size: 12px; text-decoration: none; }
+.lecturer-submission-chart { display: block; width: 100%; height: auto; margin-top: 24px; }
+.lecturer-submission-chart text { fill: #98989d; font: 12px 'Inter', sans-serif; }
+.lecturer-theme .lecturer-chart-note { font-size: 12px; margin-bottom: 0; }
+.lecturer-alert { padding: 16px; margin-top: 16px; border-radius: 8px; background: #3a1c1c; border-left: 4px solid #ff453a; color: #ff453a; }
+.lecturer-alert strong, .lecturer-alert span { display: block; }
+.lecturer-alert span { margin-top: 8px; font-size: 12px; }
+.lecturer-theme .lecturer-good-status { color: #32d74b; margin-block: 24px; }
+.lecturer-theme .platform-late { background: #3a1c1c; color: #ff453a; }
+.lecturer-queue-links { display: flex; flex-wrap: wrap; gap: 16px; margin-top: 24px; font-size: 13px; }
+.lecturer-queue-links a { text-decoration: none; }
+.lecturer-time, .lecturer-dashboard time { font-family: 'JetBrains Mono', monospace; color: #00e5ff; white-space: nowrap; font-size: 12px; }
+.lecturer-theme .platform-list-row > div { min-width: 0; overflow-wrap: anywhere; }
+@media (max-width: 1100px) {
+  .lecturer-main-panel, .lecturer-side-panel { grid-column: span 12; }
+}
+@media (max-width: 800px) {
+  .lecturer-kpis, .lecturer-dashboard-grid { gap: 16px; }
+}
+@media (max-width: 600px) {
+  .lecturer-kpis { grid-template-columns: 1fr; }
+  .lecturer-theme .lecturer-time { white-space: normal; text-align: right; }
+}

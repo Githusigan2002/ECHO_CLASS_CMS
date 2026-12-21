@@ -1,0 +1,476 @@
+/* Auth Page Layout Styles */
+.auth-page-container {
+  min-height: 100vh;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+  position: relative;
+  overflow: hidden;
+  background-color: var(--bg-page);
+}
+
+/* Background Ambient Orbs */
+.bg-orb {
+  position: absolute;
+  border-radius: 50%;
+  filter: blur(80px);
+  pointer-events: none;
+  z-index: 0;
+}
+
+.bg-orb-1 {
+  width: 450px;
+  height: 450px;
+  top: -100px;
+  left: -100px;
+  background: radial-gradient(circle, rgba(30, 58, 95, 0.07) 0%, rgba(30, 58, 95, 0) 70%);
+  animation: floatOrb 12s ease-in-out infinite;
+}
+
+.bg-orb-2 {
+  width: 400px;
+  height: 400px;
+  bottom: -80px;
+  right: -80px;
+  background: radial-gradient(circle, rgba(30, 58, 95, 0.04) 0%, rgba(30, 58, 95, 0) 70%);
+  animation: floatOrbAlt 15s ease-in-out infinite;
+}
+
+/* Main Split Glass Container */
+.auth-card-wrapper {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  max-width: 1000px;
+  display: grid;
+  grid-template-columns: 1.1fr 1fr;
+  min-height: 620px;
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+}
+
+@media (max-width: 868px) {
+  .auth-card-wrapper {
+    grid-template-columns: 1fr;
+    max-width: 480px;
+    min-height: auto;
+  }
+}
+
+/* Left Hero Branding Panel */
+.auth-hero-panel {
+  background: linear-gradient(145deg, #1E3A5F, #16304F);
+  padding: 48px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  color: #ffffff;
+  position: relative;
+  overflow: hidden;
+}
+
+@media (max-width: 868px) {
+  .auth-hero-panel {
+    display: none;
+  }
+}
+
+.auth-hero-bg-pattern {
+  position: absolute;
+  inset: 0;
+  opacity: 0.12;
+  background-size: 24px 24px;
+  background-image: radial-gradient(circle, #ffffff 1px, transparent 1px);
+}
+
+.auth-hero-header {
+  position: relative;
+  z-index: 2;
+}
+
+.auth-brand-logo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 24px;
+}
+
+.auth-brand-title {
+  font-family: var(--font-heading);
+  font-size: 1.5rem;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.auth-hero-body {
+  position: relative;
+  z-index: 2;
+  margin: 32px 0;
+}
+
+.auth-hero-title {
+  font-family: var(--font-heading);
+  font-size: 2.2rem;
+  font-weight: 700;
+  line-height: 1.25;
+  margin-bottom: 16px;
+}
+
+.auth-hero-subtitle {
+  font-size: 1rem;
+  opacity: 0.9;
+  line-height: 1.6;
+}
+
+/* Hero Feature Badges */
+.auth-hero-features {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  margin-top: 28px;
+}
+
+.hero-feature-item {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  background: rgba(255, 255, 255, 0.12);
+  backdrop-filter: blur(8px);
+  padding: 12px 18px;
+  border-radius: var(--radius-md);
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  font-size: 0.9rem;
+  font-weight: 500;
+}
+
+.feature-icon-badge {
+  width: 34px;
+  height: 34px;
+  border-radius: var(--radius-sm);
+  background: rgba(255, 255, 255, 0.2);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.auth-hero-footer {
+  position: relative;
+  z-index: 2;
+  font-size: 0.8rem;
+  opacity: 0.75;
+}
+
+/* Right Form Panel */
+.auth-form-panel {
+  padding: 44px 40px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  position: relative;
+  background: var(--bg-card);
+}
+
+@media (max-width: 480px) {
+  .auth-form-panel {
+    padding: 32px 24px;
+  }
+}
+
+.auth-top-nav {
+  position: absolute;
+  top: 24px;
+  right: 24px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.theme-toggle-btn {
+  width: 38px;
+  height: 38px;
+  border-radius: var(--radius-full);
+  border: 1px solid var(--border-color);
+  background: var(--bg-input);
+  color: var(--text-main);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.theme-toggle-btn:hover {
+  background: var(--bg-element);
+  transform: rotate(15deg);
+}
+
+/* Header inside Form */
+.form-header {
+  margin-bottom: 28px;
+}
+
+.mobile-brand-logo {
+  display: none;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 16px;
+}
+
+@media (max-width: 868px) {
+  .mobile-brand-logo {
+    display: flex;
+  }
+}
+
+.form-title {
+  font-family: var(--font-heading);
+  font-size: 1.75rem;
+  font-weight: 700;
+  color: var(--text-main);
+  margin-bottom: 6px;
+}
+
+.form-subtitle {
+  font-size: 0.9rem;
+  color: var(--text-muted);
+}
+
+/* Role Selector Component */
+.role-selector {
+  display: flex;
+  background: var(--bg-element);
+  padding: 4px;
+  border-radius: var(--radius-md);
+  margin-bottom: 24px;
+  border: 1px solid var(--border-color);
+}
+
+.role-tab {
+  flex: 1;
+  padding: 8px 12px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  border: none;
+  background: transparent;
+  color: var(--text-muted);
+  border-radius: var(--radius-sm);
+  cursor: pointer;
+  transition: all 0.2s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+}
+
+.role-tab.active {
+  background: #1E3A5F;
+  color: #ffffff;
+  box-shadow: var(--shadow-sm);
+}
+
+/* Form Helper row */
+.form-options-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 24px;
+  font-size: 0.875rem;
+}
+
+.checkbox-label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--text-main);
+  cursor: pointer;
+  user-select: none;
+}
+
+.custom-checkbox {
+  width: 18px;
+  height: 18px;
+  border-radius: 4px;
+  border: 1px solid var(--border-color);
+  background: var(--bg-input);
+  accent-color: var(--primary);
+  cursor: pointer;
+}
+
+/* Demo Credentials Box */
+.demo-box {
+  margin-top: 24px;
+  padding: 14px;
+  background: var(--bg-element);
+  border: 1px dashed var(--border-color);
+  border-radius: var(--radius-md);
+  text-align: center;
+}
+
+.demo-title {
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: var(--text-muted);
+  margin-bottom: 10px;
+}
+
+.demo-buttons {
+  display: flex;
+  gap: 8px;
+}
+
+.demo-btn {
+  flex: 1;
+  padding: 6px 10px;
+  font-size: 0.78rem;
+  font-weight: 500;
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-sm);
+  background: var(--bg-input);
+  color: var(--text-main);
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+
+.demo-btn:hover {
+  border-color: var(--primary);
+  color: var(--primary);
+  background: rgba(30, 58, 95, 0.04);
+}
+
+/* OTP Code 6-digit Inputs */
+.otp-container {
+  display: flex;
+  gap: 8px;
+  justify-content: space-between;
+  margin-bottom: 20px;
+}
+
+.otp-digit-input {
+  width: 48px;
+  height: 54px;
+  font-size: 1.4rem;
+  font-weight: 700;
+  text-align: center;
+  background: var(--bg-input);
+  border: 1.5px solid var(--border-color);
+  border-radius: var(--radius-md);
+  color: var(--text-main);
+  outline: none;
+  transition: all 0.2s ease;
+}
+
+.otp-digit-input:focus {
+  border-color: var(--primary);
+  box-shadow: 0 0 0 3px rgba(30, 58, 95, 0.12);
+}
+
+/* Progress Step Wizard Indicator */
+.step-indicator {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  margin-bottom: 24px;
+}
+
+.step-dot {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background: var(--bg-element);
+  color: var(--text-muted);
+  font-size: 0.8rem;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid var(--border-color);
+  transition: all 0.2s ease;
+}
+
+.step-dot.active {
+  background: var(--primary);
+  color: #ffffff;
+  border-color: var(--primary);
+}
+
+.step-dot.completed {
+  background: #15803D;
+  color: #ffffff;
+  border-color: #15803D;
+}
+
+.step-line {
+  width: 24px;
+  height: 2px;
+  background: var(--border-color);
+}
+
+.step-line.active {
+  background: var(--primary);
+}
+
+/* Password Strength Indicator */
+.password-meter-container {
+  margin-top: 6px;
+  margin-bottom: 14px;
+}
+
+.meter-bar-track {
+  width: 100%;
+  height: 5px;
+  background: var(--bg-element);
+  border-radius: 4px;
+  overflow: hidden;
+  display: flex;
+  gap: 3px;
+  margin-bottom: 8px;
+}
+
+.meter-bar-segment {
+  flex: 1;
+  height: 100%;
+  background: var(--border-color);
+  transition: background-color 0.3s ease;
+}
+
+.meter-bar-segment.weak { background-color: #B91C1C; }
+.meter-bar-segment.medium { background-color: #B45309; }
+.meter-bar-segment.strong { background-color: #15803D; }
+
+.strength-checklist {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 4px 12px;
+  font-size: 0.75rem;
+}
+
+.check-item {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  color: var(--text-muted);
+}
+
+.check-item.valid {
+  color: #15803D;
+}
+
+/* Success Card View */
+.success-icon-wrapper {
+  width: 68px;
+  height: 68px;
+  border-radius: 50%;
+  background: rgba(21, 128, 61, 0.1);
+  color: #15803D;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 20px;
+  border: 1px solid rgba(21, 128, 61, 0.25);
+}

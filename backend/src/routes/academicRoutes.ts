@@ -1,0 +1,25 @@
+import { Router } from 'express';
+import { authorizeRoles, protect } from '../middleware/authMiddleware.js';
+import { maintenanceGuard } from '../middleware/maintenanceMiddleware.js';
+import { getTeachingPolicy, previewSetup, activateTeaching, updateTeachingPolicy, listAllocations, createAllocation, revokeAllocation, listSessions, createSession, updateSessionState, getRoster, saveRoster, attendanceHistory, studentAttendanceSummary, saveTimetable, retireTimetable } from '../controllers/academicController.js';
+
+const router = Router();
+router.use(protect, maintenanceGuard, authorizeRoles('university_admin', 'lecturer', 'student'));
+router.get('/policy', getTeachingPolicy);
+router.post('/setup/preview', authorizeRoles('university_admin'), previewSetup);
+router.post('/setup/activate', authorizeRoles('university_admin'), activateTeaching);
+router.patch('/policy', authorizeRoles('university_admin'), updateTeachingPolicy);
+router.get('/allocations', authorizeRoles('university_admin', 'lecturer'), listAllocations);
+router.post('/allocations', authorizeRoles('university_admin'), createAllocation);
+router.post('/allocations/:id/revoke', authorizeRoles('university_admin'), revokeAllocation);
+router.post('/timetables', authorizeRoles('university_admin'), saveTimetable);
+router.patch('/timetables/:id', authorizeRoles('university_admin'), saveTimetable);
+router.post('/timetables/:id/retire', authorizeRoles('university_admin'), retireTimetable);
+router.get('/sessions', listSessions);
+router.post('/sessions', authorizeRoles('university_admin', 'lecturer'), createSession);
+router.patch('/sessions/:id/state', authorizeRoles('university_admin', 'lecturer'), updateSessionState);
+router.get('/sessions/:id/roster', getRoster);
+router.put('/sessions/:id/roster', authorizeRoles('university_admin', 'lecturer'), saveRoster);
+router.get('/sessions/:id/history', attendanceHistory);
+router.get('/attendance/summary', authorizeRoles('student'), studentAttendanceSummary);
+export default router;

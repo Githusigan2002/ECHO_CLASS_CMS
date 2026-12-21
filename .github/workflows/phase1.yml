@@ -1,0 +1,82 @@
+name: Web and backend baseline
+on:
+  push:
+    paths: ['backend/**', 'web/**', '.github/workflows/phase1.yml']
+  pull_request:
+    paths: ['backend/**', 'web/**', '.github/workflows/phase1.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+env:
+  MONGOMS_DISABLE_POSTINSTALL: '1'
+  PLAYWRIGHT_BROWSERS_PATH: '0'
+jobs:
+  unit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+          cache: npm
+          cache-dependency-path: |
+            backend/package-lock.json
+            web/package-lock.json
+      - run: npm ci --prefix backend
+      - run: npm ci --prefix web
+      - run: npm audit --prefix backend --audit-level=moderate
+      - run: npm audit --prefix web --audit-level=moderate
+      - run: npm --prefix backend run test:unit
+      - run: npm --prefix web run test:unit
+      - run: npm --prefix web run lint
+      - run: npm --prefix web run build
+  database:
+    needs: unit
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - run: npm ci --prefix backend
+      - run: npm --prefix backend run test:db
+      - run: npm --prefix backend run test:phase2:db
+      - run: npm --prefix backend run test:phase3:db
+      - run: npm --prefix backend run test:phase4:db
+      - run: sudo apt-get update && sudo apt-get install -y --no-install-recommends clamav
+      - run: npm --prefix backend run test:phase5:db
+        env:
+          TEST_CLAMAV_FIXTURE_SIGNATURES: '1'
+      - run: npm --prefix backend run test:phase6:db
+        env:
+          TEST_CLAMAV_FIXTURE_SIGNATURES: '1'
+      - run: node backend/scripts/run-disposable-tests.cjs --phase7
+        env:
+          TEST_CLAMAV_FIXTURE_SIGNATURES: '1'
+  browser:
+    needs: database
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - run: npm ci --prefix backend
+      - run: npm ci --prefix web
+      - run: npx playwright install --with-deps chromium
+        working-directory: web
+      - run: sudo apt-get update && sudo apt-get install -y --no-install-recommends clamav
+      - run: npm --prefix web run test:browser
+        env:
+          TEST_CLAMAV_FIXTURE_SIGNATURES: '1'
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: synthetic-browser-evidence
+          path: |
+            web/playwright-report/
+            web/test-results/
+          retention-days: 7
